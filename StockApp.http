@@ -1,0 +1,6 @@
+@StockApp_HostAddress = http://localhost:5197
+
+GET {{StockApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
